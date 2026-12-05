@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "cities": [
+    {
+      "slug": "kyiv",
+      "name": {
+        "uk": "Київ",
+        "en": "Kyiv"
+      },
+      "genitive": {
+        "uk": "Києва",
+        "en": "Kyiv"
+      },
+      "bbox": [
+        30.2361453,
+        50.2132422,
+        30.8263593,
+        50.5908142
+      ],
+      "url": "https://vladpliska.github.io/topotyk/packs/kyiv-1.tpk",
+      "packVersion": 1,
+      "buildings": 103065
+    }
+  ]
+}
